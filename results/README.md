@@ -1,0 +1,13 @@
+# Experimental Results
+
+This folder contains visualisations and performance analysis
+from the aircraft engine RUL prediction experiments.
+
+Planned visualisations:
+
+- Model performance comparison
+- Training and validation loss
+- Predicted vs actual RUL
+- Sensor importance
+- Attention weight visualisations
+- Prediction uncertainty analysis
