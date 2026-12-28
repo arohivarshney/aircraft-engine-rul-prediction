@@ -9,6 +9,7 @@ Planned visualisations:
   ![Model Performance Comparison](model_performance_comparison.png)
 - Training and validation loss
 - Predicted vs actual RUL
+  ![Predicted vs Actual RUL](predicted_vs_actual_rul.png)
 - Sensor importance
 - Attention weight visualisations
 - Prediction uncertainty analysis
