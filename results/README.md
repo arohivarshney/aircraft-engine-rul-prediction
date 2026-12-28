@@ -6,6 +6,7 @@ from the aircraft engine RUL prediction experiments.
 Planned visualisations:
 
 - Model performance comparison
+  ![Model Performance Comparison](model_performance_comparison.png)
 - Training and validation loss
 - Predicted vs actual RUL
 - Sensor importance
