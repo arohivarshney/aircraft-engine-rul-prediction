@@ -12,5 +12,8 @@ Planned visualisations:
 - Predicted vs actual RUL
   ![Predicted vs Actual RUL](predicted_vs_actual_rul.png)
 - Sensor importance
+  ![Sensor Importance](sensor_importance.png)
 - Attention weight visualisations
+  ![Attention Weight Visualisation](attention_weight_visualisation.png)
 - Prediction uncertainty analysis
+  ![Prediction Uncertainty Analysis](prediction_uncertainty_analysis.png)
