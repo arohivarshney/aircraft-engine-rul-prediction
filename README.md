@@ -6,6 +6,12 @@ An aircraft engine does not fail overnight. Its components gradually degrade ove
 
 This project develops a machine learning and deep learning workflow to estimate the **Remaining Useful Life (RUL)** of aircraft turbofan engines using multivariate sensor data from NASA's C-MAPSS dataset.
 
+## Quick Links
+
+- [Jupyter Notebook](Aircraft_Engine_RUL_LSTM_v2.ipynb)
+- [Experimental Results and Visualisations](results/README.md)
+- [Dataset Information](data/README.md)
+
 ## Project Overview
 
 The objective is to predict how many operational cycles an aircraft engine has remaining before failure.
@@ -28,8 +34,6 @@ Each observation contains engine operating settings and 21 sensor measurements r
 The main model comparison focuses on FD001.
 
 ## Methodology
-
-The project follows these stages:
 
 1. **Data Loading and Exploration:** Loading engine sensor data and analysing degradation patterns.
 2. **Sensor Selection:** Selecting 14 informative sensors out of 21.
@@ -63,14 +67,27 @@ Reported results on the FD001 test set:
 
 *Lower MAE and RMSE indicate better predictions. Higher R² indicates a better fit.*
 
-## Advanced Experiments
+The Simple RNN achieved the best MAE, RMSE and R², while the Basic LSTM achieved the lowest NASA score.
 
-Beyond the baseline models, the project explores:
+## Advanced Experiments
 
 - **Monte Carlo Dropout:** Estimating prediction uncertainty through multiple stochastic forward passes.
 - **Domain Adaptation:** Using Maximum Mean Discrepancy (MMD) to investigate adaptation from FD001 to FD002.
 - **Explainable AI:** Analysing sensor importance using permutation importance.
 - **Temporal Attention:** Investigating which time steps contribute most to RUL predictions.
+
+## Results and Visualisations
+
+The project includes visualisations covering:
+
+- Training and validation loss
+- Predicted vs actual RUL
+- Sensor importance
+- Attention weight visualisation
+- Prediction uncertainty analysis
+- Model performance comparisons
+
+**[Explore all experimental results →](results/README.md)**
 
 ## Evaluation Metrics
 
